@@ -38,5 +38,5 @@
 * **PowerShell (Windows Default):**
 
   ```powershell
-  116..140 | % { ni "q\$_.js" }
+  126..131 | % { ni "q${_}.js" }
   ```

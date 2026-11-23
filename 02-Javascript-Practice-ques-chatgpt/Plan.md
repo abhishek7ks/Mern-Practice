@@ -160,12 +160,12 @@
 * [✅] Q121 🟢 `startsWith()` / `endsWith()` use karo.
 * [✅] Q122 🟢 Substring extract karo.
 * [✅] Q123 🟢 String reverse karo.
-* [ ] Q124 🟢 Palindrome string check karo.
-* [ ] Q125 🟢 Character count karo.
-* [ ] Q126 🟢 Spaces count karo.
-* [ ] Q127 🟢 Vowels count karo.
-* [ ] Q128 🟢 Consonants count karo.
-* [ ] Q129 🟢 Words count karo.
+* [✅] Q124 🟢 Palindrome string check karo.
+* [✅] Q125 🟢 Character count karo.
+* [✅] Q126 🟢 Spaces count karo.
+* [✅] Q127 🟢 Vowels count karo.
+* [✅] Q128 🟢 Consonants count karo.
+* [✅] Q129 🟢 Words count karo.
 * [ ] Q130 🟢 First letter uppercase karo.
 * [ ] Q131 🟢 Every word capitalize karo.
 * [ ] Q132 🟡 Duplicate characters find karo.
