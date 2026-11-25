@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "first_name": "Aarav",
+    "last_name": "Sharma",
+    "email": "aarav@example.com",
+    "gender": "Male",
+    "job_title": "Backend Developer"
+  },
+  {
+    "id": 2,
+    "first_name": "Neha",
+    "last_name": "Verma",
+    "email": "neha@example.com",
+    "gender": "Female",
+    "job_title": "Frontend Engineer"
+  },
+  {
+    "id": 3,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan@example.com",
+    "gender": "Male",
+    "job_title": "Full Stack Developer"
+  },
+  {
+    "id": 4,
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "email": "priya@example.com",
+    "gender": "Female",
+    "job_title": "UI/UX Designer"
+  },
+  {
+    "id": 5,
+    "first_name": "Kabir",
+    "last_name": "Mehta",
+    "email": "kabir@example.com",
+    "gender": "Male",
+    "job_title": "DevOps Engineer"
+  }
+]
