@@ -169,9 +169,9 @@
 * [🔁] Q130 🟢 First letter uppercase karo.
 * [🔁] Q131 🟢 Every word capitalize karo.
 * [🔁] Q132 🟡 Duplicate characters find karo.
-* [ ] Q133 🟡 Most frequent character find karo.
-* [ ] Q134 🟡 Anagram checker banao.
-* [ ] Q135 🟡 String compression implement karo.
+* [🔁] Q133 🟡 Most frequent character find karo.
+* [🔁] Q134 🟡 Anagram checker banao.
+* [🔁] Q135 🟡 String compression implement karo.
 * [ ] Q136 🟡 Run-length encoding implement karo.
 * [ ] Q137 🟡 Sentence ke words reverse karo.
 * [ ] Q138 🟡 Longest word find karo.
