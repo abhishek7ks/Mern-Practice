@@ -172,7 +172,7 @@
 * [🔁] Q133 🟡 Most frequent character find karo.
 * [🔁] Q134 🟡 Anagram checker banao.
 * [🔁] Q135 🟡 String compression implement karo.
-* [ ] Q136 🟡 Run-length encoding implement karo.
+* [🔁] Q136 🟡 Run-length encoding implement karo.
 * [ ] Q137 🟡 Sentence ke words reverse karo.
 * [ ] Q138 🟡 Longest word find karo.
 * [ ] Q139 🔴 Custom `replaceAll()` logic implement karo.
