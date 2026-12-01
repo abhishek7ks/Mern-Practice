@@ -241,7 +241,7 @@
 
 **Expected skill:** structured data, transformation aur object modelling.
 
-* [ ] Q191 🟢 Object create karo.
+* [✅] Q191 🟢 Object create karo.
 * [ ] Q192 🟢 Properties read/update/delete karo.
 * [ ] Q193 🟢 Nested object access karo.
 * [ ] Q194 🟢 Object methods banao.
@@ -320,7 +320,7 @@
 
 **Expected skill:** modern syntax ko naturally use karna.
 
-* [ ] Q256 🟢 Destructuring arrays.
+* [✅] Q256 🟢 Destructuring arrays.
 * [ ] Q257 🟢 Destructuring objects.
 * [ ] Q258 🟢 Rename destructured variables.
 * [ ] Q259 🟢 Default destructuring values.
