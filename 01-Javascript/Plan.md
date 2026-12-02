@@ -67,7 +67,7 @@
 * [✅] Q49 🟢 Electricity bill slab calculator banao.
 * [✅] Q50 🟡 Income-tax style progressive slab calculator banao.
 * [✅] Q51 🟡 Login validation using email/password conditions banao.
-* [✅]Q52 🟡 Three numbers ko conditions se ascending order mein print karo.
+* [✅] Q52 🟡 Three numbers ko conditions se ascending order mein print karo.
 * [✅] Q53 🟡 Triangle valid hai ya nahi check karo.
 * [✅] Q54 🟡 Triangle ka type identify karo.
 * [✅] Q55 🔴 Nested conditions use karke shipping fee calculator banao.
@@ -242,16 +242,16 @@
 **Expected skill:** structured data, transformation aur object modelling.
 
 * [✅] Q191 🟢 Object create karo.
-* [ ] Q192 🟢 Properties read/update/delete karo.
-* [ ] Q193 🟢 Nested object access karo.
-* [ ] Q194 🟢 Object methods banao.
-* [ ] Q195 🟢 Computed property names use karo.
-* [ ] Q196 🟢 `Object.keys()` practice.
-* [ ] Q197 🟢 `Object.values()` practice.
-* [ ] Q198 🟢 `Object.entries()` practice.
-* [ ] Q199 🟢 Object ko array mein transform karo.
-* [ ] Q200 🟢 Array ko object map mein transform karo.
-* [ ] Q201 🟢 `Object.assign()` use karo.
+* [✅] Q192 🟢 Properties read/update/delete karo.
+* [✅] Q193 🟢 Nested object access karo.
+* [✅] Q194 🟢 Object methods banao.
+* [✅] Q195 🟢 Computed property names use karo.
+* [✅] Q196 🟢 `Object.keys()` practice.
+* [✅] Q197 🟢 `Object.values()` practice.
+* [✅] Q198 🟢 `Object.entries()` practice.
+* [✅] Q199 🟢 Object ko array mein transform karo.
+* [✅] Q200 🟢 Array ko object map mein transform karo.
+* [✅] Q201 🟢 `Object.assign()` use karo.
 * [ ] Q202 🟢 Spread with objects use karo.
 * [ ] Q203 🟢 Shallow copy vs reference demonstrate karo.
 * [ ] Q204 🟡 Nested object clone karo.
