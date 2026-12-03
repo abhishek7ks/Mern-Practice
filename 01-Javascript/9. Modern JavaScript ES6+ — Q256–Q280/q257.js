@@ -1,13 +1,13 @@
 // Q257 🟢 Destructuring objects.
 
-const details = {
-    name: "Abhishek",
-    country: "India",
-    age: 23
-}
+const obj = {
+  name: "Abhishek",
+  age: 23,
+  city: "Meerut",
+};
 
-const {name,country,age} = details;
+const{name, age, city} = obj;
 
 console.log(name);
-console.log(country);
 console.log(age);
+console.log(city);

@@ -252,8 +252,8 @@
 * [✅] Q199 🟢 Object ko array mein transform karo.
 * [✅] Q200 🟢 Array ko object map mein transform karo.
 * [✅] Q201 🟢 `Object.assign()` use karo.
-* [ ] Q202 🟢 Spread with objects use karo.
-* [ ] Q203 🟢 Shallow copy vs reference demonstrate karo.
+* [✅] Q202 🟢 Spread with objects use karo.
+* [✅] Q203 🟢 Shallow copy vs reference demonstrate karo.
 * [ ] Q204 🟡 Nested object clone karo.
 * [ ] Q205 🟡 Deep clone using `structuredClone()`.
 * [ ] Q206 🟡 Object se specific properties pick karo.
@@ -321,16 +321,16 @@
 **Expected skill:** modern syntax ko naturally use karna.
 
 * [✅] Q256 🟢 Destructuring arrays.
-* [ ] Q257 🟢 Destructuring objects.
-* [ ] Q258 🟢 Rename destructured variables.
-* [ ] Q259 🟢 Default destructuring values.
-* [ ] Q260 🟢 Nested destructuring.
-* [ ] Q261 🟢 Rest operator with arrays.
-* [ ] Q262 🟢 Rest operator with objects.
-* [ ] Q263 🟢 Spread arrays.
-* [ ] Q264 🟢 Spread objects.
-* [ ] Q265 🟢 Optional chaining.
-* [ ] Q266 🟢 Nullish coalescing.
+* [✅] Q257 🟢 Destructuring objects.
+* [✅] Q258 🟢 Rename destructured variables.
+* [✅] Q259 🟢 Default destructuring values.
+* [✅] Q260 🟢 Nested destructuring.
+* [✅] Q261 🟢 Rest operator with arrays.
+* [✅] Q262 🟢 Rest operator with objects.
+* [✅] Q263 🟢 Spread arrays.
+* [✅] Q264 🟢 Spread objects.
+* [✅] Q265 🟢 Optional chaining.
+* [✅] Q266 🟢 Nullish coalescing.
 * [ ] Q267 🟢 Logical assignment operators.
 * [ ] Q268 🟡 Default parameters + destructuring combine karo.
 * [ ] Q269 🟡 `for...of` use karo.
@@ -343,7 +343,7 @@
 * [ ] Q276 🟡 Symbol ka example banao.
 * [ ] Q277 🟡 Generator function ka simple example.
 * [ ] Q278 🟡 Iterator protocol ka custom example.
-* [ ] Q279 🔴 ES modules mein utilities split karo.
+* [✅] Q279 🔴 ES modules mein utilities split karo.
 * [ ] Q280 🔴 Circular dependency problem ko demonstrate aur avoid karo.
 
 ---
