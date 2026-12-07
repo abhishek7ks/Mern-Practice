@@ -473,13 +473,13 @@
 
 **Expected skill:** bugs ko systematically identify aur handle karna.
 
-* [ ] Q381 🟢 `try/catch` use karo.
-* [ ] Q382 🟢 `finally` use karo.
-* [ ] Q383 🟢 Custom error throw karo.
-* [ ] Q384 🟢 Built-in error types identify karo.
-* [ ] Q385 🟢 `Error` object inspect karo.
-* [ ] Q386 🟢 Synchronous error handle karo.
-* [ ] Q387 🟢 Async error handle karo.
+* [✅] Q381 🟢 `try/catch` use karo.
+* [✅] Q382 🟢 `finally` use karo.
+* [✅] Q383 🟢 Custom error throw karo.
+* [✅] Q384 🟢 Built-in error types identify karo.
+* [✅] Q385 🟢 `Error` object inspect karo.
+* [✅] Q386 🟢 Synchronous error handle karo.
+* [🔁] Q387 🟢 Async error handle karo.
 * [ ] Q388 🟡 Nested try/catch ka use-case.
 * [ ] Q389 🟡 Error rethrow pattern.
 * [ ] Q390 🟡 Custom `ValidationError`.
