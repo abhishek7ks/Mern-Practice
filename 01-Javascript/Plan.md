@@ -496,8 +496,8 @@
 **Expected skill:** asynchronous JavaScript ko deeply samajhna.
 
 * [✅] Q396 🟢 Synchronous vs asynchronous code compare karo.
-* [ ] Q397 🟢 Callback ka basic example.
-* [ ] Q398 🟢 Callback with `setTimeout`.
+* [✅] Q397 🟢 Callback ka basic example.
+* [✅] Q398 🟢 Callback with `setTimeout`.
 * [ ] Q399 🟢 Callback hell ka example.
 * [ ] Q400 🟢 Callback hell refactor karo.
 * [ ] Q401 🟢 Promise create karo.
