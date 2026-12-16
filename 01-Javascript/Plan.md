@@ -498,17 +498,17 @@
 * [✅] Q396 🟢 Synchronous vs asynchronous code compare karo.
 * [✅] Q397 🟢 Callback ka basic example.
 * [✅] Q398 🟢 Callback with `setTimeout`.
-* [ ] Q399 🟢 Callback hell ka example.
-* [ ] Q400 🟢 Callback hell refactor karo.
-* [ ] Q401 🟢 Promise create karo.
-* [ ] Q402 🟢 Promise resolve/reject.
-* [ ] Q403 🟢 `.then()` use karo.
-* [ ] Q404 🟢 `.catch()` use karo.
-* [ ] Q405 🟢 `.finally()` use karo.
-* [ ] Q406 🟢 Promise chaining.
-* [ ] Q407 🟢 Promise return from `.then()`.
-* [ ] Q408 🟢 Promise error propagation.
-* [ ] Q409 🟡 `Promise.all()`.
+* [✅] Q399 🟢 Callback hell ka example.
+* [✅] Q400 🟢 Callback hell refactor karo.
+* [✅] Q401 🟢 Promise create karo.
+* [✅] Q402 🟢 Promise resolve/reject.
+* [✅] Q403 🟢 `.then()` use karo.
+* [✅] Q404 🟢 `.catch()` use karo.
+* [✅] Q405 🟢 `.finally()` use karo.
+* [✅] Q406 🟢 Promise chaining.
+* [✅] Q407 🟢 Promise return from `.then()`.
+* [✅] Q408 🟢 Promise error propagation.
+* [✅] Q409 🟡 `Promise.all()`.
 * [ ] Q410 🟡 `Promise.allSettled()`.
 * [ ] Q411 🟡 `Promise.race()`.
 * [ ] Q412 🟡 `Promise.any()`.
