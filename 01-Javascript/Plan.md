@@ -509,8 +509,8 @@
 * [✅] Q407 🟢 Promise return from `.then()`.
 * [✅] Q408 🟢 Promise error propagation.
 * [✅] Q409 🟡 `Promise.all()`.
-* [ ] Q410 🟡 `Promise.allSettled()`.
-* [ ] Q411 🟡 `Promise.race()`.
+* [✅] Q410 🟡 `Promise.allSettled()`.
+* [✅] Q411 🟡 `Promise.race()`.
 * [ ] Q412 🟡 `Promise.any()`.
 * [ ] Q413 🟡 Sequential async tasks.
 * [ ] Q414 🟡 Parallel async tasks.

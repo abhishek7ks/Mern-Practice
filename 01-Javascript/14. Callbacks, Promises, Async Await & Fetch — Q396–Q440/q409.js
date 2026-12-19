@@ -30,9 +30,12 @@ const bookCab = () => {
     })
 }
 
-Promise.all([bookFlight() , bookHotel(false) , bookCab()])
+Promise.all([bookFlight() , bookHotel(true) , bookCab()])
     .then((results) => {
         console.log(`You're Booking is Complete: `, results);
+        console.log(results[0]);
+        console.log(results[1]);
+        console.log(results[[2]]);
     })
     .catch((err) => {
         console.log(`You're Booking is Not Complete: ${err.message}`);
