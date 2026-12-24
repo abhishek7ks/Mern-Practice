@@ -13,7 +13,7 @@ const prepareFood = (restaurant, isKitchenOpen) => {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
             if (isKitchenOpen) {
-                console.log("Food ban raha hai at:", restaurant)
+                console.log("2. Food ban raha hai at:", restaurant)
                 resolve("Biryani Ready")
             } else {
                 reject(new Error("Kitchen band hai!"))
@@ -32,9 +32,15 @@ const deliverFood = (food) => {
 }
 
 selectRestaurantName("Tempting Food")
-.then((restaurantname) => {
-return prepareFood(restaurantname,true)
+.then((restaurantName) => {
+return prepareFood(restaurantName,true)
 })
 .then((food) => {
-    return deliverFood
+    return deliverFood(food)
+})
+.then((finalMsg) => {
+    console.log(finalMsg);
+})
+.catch((err) => {
+    console.log("Error: ", err.message);
 })

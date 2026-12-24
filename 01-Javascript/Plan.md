@@ -512,8 +512,8 @@
 * [✅] Q410 🟡 `Promise.allSettled()`.
 * [✅] Q411 🟡 `Promise.race()`.
 * [✅] Q412 🟡 `Promise.any()`.
-* [ ] Q413 🟡 Sequential async tasks.
-* [ ] Q414 🟡 Parallel async tasks.
+* [✅] Q413 🟡 Sequential async tasks.
+* [✅] Q414 🟡 Parallel async tasks.
 * [ ] Q415 🟡 Convert callback API to Promise.
 * [ ] Q416 🟡 Async function.
 * [ ] Q417 🟡 `await` behavior.
